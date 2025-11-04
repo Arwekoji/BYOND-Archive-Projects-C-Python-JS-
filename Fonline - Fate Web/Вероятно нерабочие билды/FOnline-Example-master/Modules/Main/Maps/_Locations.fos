@@ -1,0 +1,6 @@
+// FOS Common
+
+#pragma property Global Public uint LocationStartId
+
+#pragma content Location Start
+#pragma content Map      Start

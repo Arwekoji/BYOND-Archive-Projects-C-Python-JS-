@@ -1,0 +1,17 @@
+"a" = (/turf/space,/area)
+"b" = (/turf/wall,/area)
+"c" = (/turf/floor,/area)
+"d" = (/turf/window,/area)
+
+(1,1,1) = {"
+aaaaaaaaaa
+aaaaaaaaaa
+aabbbbabaa
+aabccbabba
+aabddbabaa
+aaaaaaaaaa
+aaaaaaaaaa
+aabaabadaa
+aaaaaaaaaa
+aaaaaaaaaa
+"}

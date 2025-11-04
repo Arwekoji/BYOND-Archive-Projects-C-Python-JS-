@@ -1,0 +1,37 @@
+// DM Environment file for Макросы ODnD.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "global_lists.dm"
+#include "Макросы ODnD.dm"
+#include "dungeon_map.dmm"
+#include "mob\attributes.dm"
+#include "mob\mobs.dm"
+#include "mob\round_actions.dm"
+#include "mob\creatures\animals.dm"
+#include "mob\creatures\insects.dm"
+#include "mob\creatures\monsters.dm"
+#include "mob\humanoid\humans.dm"
+#include "mob\humanoid\other_humanoids.dm"
+#include "mob\humanoid\player.dm"
+#include "mob\humanoid\undead.dm"
+#include "mob\stats\class.dm"
+#include "mob\stats\species.dm"
+#include "obj\treasure.dm"
+#include "obj\items\armor.dm"
+#include "obj\items\items.dm"
+#include "obj\items\range_weapon.dm"
+#include "obj\items\weapon.dm"
+// END_INCLUDE
+

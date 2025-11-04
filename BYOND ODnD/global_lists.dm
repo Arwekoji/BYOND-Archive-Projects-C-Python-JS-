@@ -1,0 +1,8 @@
+/datum/defaultMonstersByType
+	var/list/difficult1 = list(/mob/humanoid/kobold, /mob/humanoid/goblin, /mob/undead/skeleton, /mob/humanoid/orc, /mob/animal/giant/rat, /mob/insect/centipede, /mob/humanoid/human/bandit, /mob/insect/spider)
+	var/list/difficult2 = list(/mob/humanoid/human/warrior, /mob/humanoid/human/conjurer, /mob/humanoid/human/berserk, /mob/humanoid/human/theurgist, /mob/humanoid/hobgoblin, /mob/humanoid/gnoll, /mob/humanoid/thoul, /mob/animal/lizard, /mob/undead/zombie, /mob/undead/ghoul)
+	var/list/difficult3 = list(/mob/humanoid/human/hero, /mob/humanoid/human/thaumaturgist, /mob/humanoid/human/swashbuckler, /mob/humanoid/human/magician, /mob/animal/giant/hog, /mob/animal/giant/snake, /mob/animal/giant/weasel, /mob/insect/giant/ant, /mob/monster/jelly/ochre, /mob/undead/wight)
+	var/list/difficult4 = list(/mob/humanoid/human/evil_priest, /mob/humanoid/human/myrmidon, /mob/humanoid/human/enchanter, /mob/humanoid/ogre, /mob/humanoid/lycanthrope, /mob/animal/white_ape, /mob/insect/giant/beetle, /mob/insect/giant/scorpion, /mob/monster/gargoyle, /mob/undead/wraith)
+	var/list/difficult5 = list(/mob/humanoid/human/superhero, /mob/humanoid/human/sorcerer, /mob/humanoid/troll, /mob/humanoid/minotaur, /mob/humanoid/medusae, /mob/monster/wyvern, /mob/monster/manticore, /mob/monster/cockatrice, /mob/monster/hydra/young, /mob/undead/spectre, /mob/undead/mummie)
+	var/list/difficult6 = list(/mob/humanoid/human/lord, /mob/humanoid/human/wizard, /mob/humanoid/human/evil_high_priest, /mob/monster/dragon, /mob/monster/basilisk, /mob/monster/gorgon, /mob/monster/chimera, /mob/monster/purple_worm, /mob/monster/hydra, /mob/humanoid/giant, /mob/undead/spectre, /mob/undead/vampire)
+

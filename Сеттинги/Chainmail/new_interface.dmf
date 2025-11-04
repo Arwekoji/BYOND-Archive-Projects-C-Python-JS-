@@ -1,0 +1,326 @@
+macro "macro"
+	elem 
+		name = "Center+REP"
+		command = ".center"
+	elem 
+		name = "Northeast+REP"
+		command = ".northeast"
+	elem 
+		name = "Southeast+REP"
+		command = ".southeast"
+	elem 
+		name = "Southwest+REP"
+		command = ".southwest"
+	elem 
+		name = "Northwest+REP"
+		command = ".northwest"
+	elem "WestEnd"
+		name = "West+UP"
+		command = "westend"
+	elem 
+		name = "West+REP"
+		command = ".west"
+	elem "NorthEnd"
+		name = "North+UP"
+		command = "northend"
+	elem 
+		name = "North+REP"
+		command = ".north"
+	elem "EastEnd"
+		name = "East+UP"
+		command = "eastend"
+	elem 
+		name = "East+REP"
+		command = ".east"
+	elem "SouthEnd"
+		name = "South+UP"
+		command = "southend"
+	elem 
+		name = "South+REP"
+		command = ".south"
+
+
+menu "menu"
+	elem 
+		name = "&File"
+		command = ""
+		saved-params = "is-checked"
+	elem 
+		name = "&Quit"
+		command = ".quit"
+		category = "&File"
+		saved-params = "is-checked"
+
+
+window "main_window"
+	elem "main_window"
+		type = MAIN
+		pos = 281,0
+		size = 788x574
+		anchor1 = none
+		anchor2 = none
+		is-default = true
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Star Gates 7 - Impossible Adventures"
+		statusbar = false
+		image-mode = tile
+		macro = "macro"
+		menu = "menu"
+	elem "main_child"
+		type = CHILD
+		pos = 0,0
+		size = 788x574
+		anchor1 = 0,0
+		anchor2 = 100,100
+		background-color = #585858
+		is-default = true
+		saved-params = "splitter"
+		left = "subwindow_mainmenu"
+		right = "subwindow_chatnchar"
+		is-vert = true
+		splitter = 70
+
+window "sub2_character"
+	elem "sub2_character"
+		type = MAIN
+		pos = 281,0
+		size = 465x421
+		anchor1 = none
+		anchor2 = none
+		background-color = #000000
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "browserchar"
+		type = BROWSER
+		pos = 0,0
+		size = 465x421
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+
+window "sub2_chat"
+	elem "sub2_chat"
+		type = MAIN
+		pos = 281,0
+		size = 303x477
+		anchor1 = none
+		anchor2 = none
+		background-color = #000000
+		is-default = true
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "button_chat_mod"
+		type = BUTTON
+		pos = 248,447
+		size = 52x27
+		anchor1 = 98,99
+		anchor2 = 100,100
+		background-color = none
+		saved-params = "is-checked"
+		text = "OOC"
+		command = ""
+	elem "input1"
+		type = INPUT
+		pos = 8,447
+		size = 232x25
+		anchor1 = 0,99
+		anchor2 = 79,100
+		saved-params = ""
+		command = "Say"
+	elem "output"
+		type = OUTPUT
+		pos = 0,0
+		size = 304x440
+		anchor1 = 0,0
+		anchor2 = 100,100
+		is-default = true
+		saved-params = "max-lines"
+
+window "sub2_setup_tab1"
+	elem "sub2_setup_tab1"
+		type = MAIN
+		pos = 281,0
+		size = 939x714
+		anchor1 = none
+		anchor2 = none
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Location"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "setup_browser_char1"
+		type = BROWSER
+		pos = -3,0
+		size = 939x720
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+
+window "sub2_setup_tab2"
+	elem "sub2_setup_tab2"
+		type = MAIN
+		pos = 281,0
+		size = 975x720
+		anchor1 = none
+		anchor2 = none
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Appearance"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "setup_browser_char2"
+		type = BROWSER
+		pos = 0,0
+		size = 975x720
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+
+window "sub2_setup_tab3"
+	elem "sub2_setup_tab3"
+		type = MAIN
+		pos = 281,0
+		size = 939x720
+		anchor1 = none
+		anchor2 = none
+		saved-params = "pos;size;is-minimized;is-maximized"
+		title = "Skills"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "setup_browser_char3"
+		type = BROWSER
+		pos = 0,0
+		size = 939x720
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+
+window "subwindow_chatnchar"
+	elem "subwindow_chatnchar"
+		type = MAIN
+		pos = 281,0
+		size = 206x617
+		anchor1 = none
+		anchor2 = none
+		background-color = #000000
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+		macro = "macro"
+		menu = "menu"
+	elem "child2"
+		type = CHILD
+		pos = 0,8
+		size = 200x520
+		anchor1 = 0,1
+		anchor2 = 97,99
+		background-color = #000000
+		saved-params = "splitter"
+		left = "sub2_character"
+		right = "sub2_chat"
+		is-vert = false
+
+window "subwindow_mainmenu"
+	elem "subwindow_mainmenu"
+		type = MAIN
+		pos = 281,0
+		size = 640x496
+		anchor1 = none
+		anchor2 = none
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "mainmenu_browser"
+		type = BROWSER
+		pos = 0,0
+		size = 640x496
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+
+window "subwindow_map"
+	elem "subwindow_map"
+		type = MAIN
+		pos = 281,0
+		size = 640x480
+		anchor1 = none
+		anchor2 = none
+		is-default = true
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "map2"
+		type = MAP
+		pos = 0,0
+		size = 640x480
+		anchor1 = 0,0
+		anchor2 = 100,100
+		is-default = true
+		saved-params = "zoom;letterbox;zoom-mode"
+
+window "subwindow_setup"
+	elem "subwindow_setup"
+		type = MAIN
+		pos = 0,0
+		size = 1352x714
+		anchor1 = none
+		anchor2 = none
+		background-color = #000000
+		saved-params = "pos;size;is-minimized;is-maximized"
+		titlebar = false
+		statusbar = false
+		can-close = false
+		can-minimize = false
+		can-resize = false
+		is-pane = true
+	elem "EXITBUT"
+		type = BUTTON
+		pos = 4,8
+		size = 20x20
+		anchor1 = none
+		anchor2 = none
+		saved-params = "is-checked"
+		text = "X"
+		command = "saveandshowmainmenu"
+	elem "setup_tab"
+		type = TAB
+		pos = 0,32
+		size = 1626x786
+		anchor1 = 0,0
+		anchor2 = 100,100
+		saved-params = ""
+		tabs = "sub2_setup_tab1,sub2_setup_tab2,sub2_setup_tab3"
+		current-tab = "sub2_setup_tab1"
+

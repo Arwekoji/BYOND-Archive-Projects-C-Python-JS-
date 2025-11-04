@@ -1,0 +1,26 @@
+// DM Environment file for Chainmail.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "abstact_objects.dm"
+#include "abstract_functions.dm"
+#include "envirovenment settings.dm"
+#include "login.dm"
+#include "План действий.dm"
+#include "new_interface.dmf"
+#include "battlemap.dmm"
+#include "mobs\data.dm"
+#include "turfs\soild_ground.dm"
+// END_INCLUDE
+

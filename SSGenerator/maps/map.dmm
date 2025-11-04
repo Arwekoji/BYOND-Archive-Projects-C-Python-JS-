@@ -1,0 +1,27 @@
+"a" = (/turf/wall,/area)
+"b" = (/turf/window,/area)
+"c" = (/turf/space,/area)
+"d" = (/turf/floor,/area{alpha=65})
+"e" = (/turf/floor/seed,/area{alpha=65})
+"f" = (/turf/floor,/area{alpha=106})
+"g" = (/turf/floor/seed,/area{alpha=106})
+
+(1,1,1) = {"
+cabbaaccccc
+cbdddaccccc
+cadddaabacc
+cbddddffbaa
+aadddfffffa
+adddffgfbaa
+dddddfffbcc
+ddedddfdbac
+dddddddddbc
+dddddddddbc
+dddddddddbc
+addddddaaac
+bddddddbacc
+bdddddddbcc
+adddddddacc
+bdddddddacc
+aaaaabbaacc
+"}

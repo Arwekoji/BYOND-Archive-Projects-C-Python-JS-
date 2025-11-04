@@ -1,0 +1,12 @@
+// BEGIN_INTERNALS
+/*
+MAP_ZOOM: 1.000
+LAST_COMPILE_TIME: 1628238960
+DIR: area mob mob\creatures mob\humanoid mob\stats obj obj\items 
+AUTO_FILE_DIR: OFF
+MAP_ICON_TYPE: 0
+LAST_COMPILE_VERSION: 513.1542
+WINDOW: mob\mobs.dm;obj\treasure.dm;obj\items\weapon.dm;obj\items\items.dm;mob\attributes.dm;mob\round_actions.dm;mob\stats\class.dm
+FILE: obj\treasure.dm
+*/
+// END_INTERNALS

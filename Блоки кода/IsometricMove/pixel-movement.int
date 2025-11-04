@@ -1,0 +1,12 @@
+// BEGIN_INTERNALS
+/*
+MAP_ZOOM: 1.000
+LAST_COMPILE_TIME: 1666521256
+DIR: benchmarks benchmarks\demo-1 benchmarks\demo-2 benchmarks\demo-3 control-schemes\vehicle control-schemes\wasd performance-demo zelda-demo 
+AUTO_FILE_DIR: OFF
+MAP_ICON_TYPE: 0
+LAST_COMPILE_VERSION: 514.1589
+WINDOW: keyboard.dm;_readme.dm;_reference.dm;isometric-demo\demo.dm;movement.dm;procs.dm;world.dm;benchmarks\demo-2\demo.dm;performance-demo\optimization.dm;zelda-demo\demo.dm
+FILE: keyboard.dm
+*/
+// END_INTERNALS

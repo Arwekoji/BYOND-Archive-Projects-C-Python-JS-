@@ -1,0 +1,1 @@
+START "IE" "SDK\Binaries\InterfaceEditor\InterfaceEditor.exe"
